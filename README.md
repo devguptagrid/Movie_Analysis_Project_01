@@ -36,6 +36,39 @@ This project uses multiple movie-related datasets obtained from kaggle (The Movi
 
 To fulfill the current objective of guiding a producer’s investment decisions, only the **movie metadata and keywords datasets** were required. Additional datasets can be integrated in future work to explore broader objectives and deeper industry insights beyond the scope of this analysis.
 
+## Folder Structure
+
+```text
+├── Data/
+│   ├── Cleaned_data/
+│   │   ├── keywords_clean.csv
+│   │   ├── links_clean.csv
+│   │   ├── movies_metadata_clean.csv
+│   │   └── ratings_agg.csv
+│   └── Raw_data/
+│       ├── credits.csv
+│       ├── keywords.csv
+│       ├── links_small.csv
+│       ├── movies_metadata.csv
+│       └── ratings_small.csv
+├── Notebooks/
+│   ├── Data_analysis/
+│   │   ├── Analysis_1.ipynb
+│   │   ├── Analysis_2.ipynb
+│   │   ├── Analysis_3.ipynb
+│   │   ├── Analysis_4.ipynb
+│   │   └── Analysis_5.ipynb
+│   └── Data_cleaning/
+│       ├── keywords.ipynb
+│       ├── link_small.ipynb
+│       ├── movie_metadata.ipynb
+│       └── rating_small.ipynb
+├── Report/
+│   └── From Data to Box Office.pdf
+├── .gitignore
+├── README.md
+└── requirements.txt
+```
 
 
 ## Key Analyses
